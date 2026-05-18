@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1779127923 source:d:\hoc\chuyen_nganh\ky1\prf192\baitaptrenlop\home_workpo\main.c
+	<stdio.h>
+	<stdlib.h>
+	"exc2.c"
+
+1779125863 source:d:\hoc\chuyen_nganh\ky1\prf192\baitaptrenlop\home_workpo\hwt.c
+	<stdio.h>
+
+1779127936 source:d:\hoc\chuyen_nganh\ky1\prf192\baitaptrenlop\home_workpo\exc2.c
+	<stdio.h>
+
+1779127794 source:d:\hoc\chuyen_nganh\ky1\prf192\baitaptrenlop\home_workpo\exc1.c
+	<stdio.h>
+
+1779127936 d:\hoc\chuyen_nganh\ky1\prf192\baitaptrenlop\home_workpo\exc2.c
+	<stdio.h>
+
